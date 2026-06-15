@@ -1,0 +1,28 @@
+/* Gutenberg / Block Editor styles — upscayl-theme */
+body {
+  font-family: 'Inter', sans-serif;
+  color: #111827;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3 {
+  font-weight: 600;
+  color: #111827;
+}
+
+.editor-styles-wrapper p {
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+.editor-styles-wrapper a { color: #7c3aed; }
+
+.editor-styles-wrapper .wp-block-button__link {
+  background: #7c3aed;
+  border-radius: 8px;
+  font-weight: 600;
+}
